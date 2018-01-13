@@ -2,7 +2,7 @@
 
 Docker Manager came up with the need to run docker in standalone mode with options that swarm cluster service was not possible or extremely impractical.
 
-In some environments we have the need to create several applications docker (apache, traefik, tomcat, jboss, php) and to access some properties of these servers it is necessary to access them via ip: port. But since there are many, it is impracticable to publish the port in each service in swarm and use them only in stadand alone mode we lose high availability property of the swarm cluster.
+In some environments we have the need to create several applications docker (apache, traefik, tomcat, jboss, wildfly, php) and to access some properties of these servers it is necessary to access them by ip:port. But since there are many, it is impracticable to publish the port in each service in swarm and use them only in stadand alone mode we lose high availability property of the swarm cluster.
 
 Docker-manager comes to help with this. It is created as a service in swarm and runs and controls N dockers configured in docker-manager.cfg in standalone mode.
 
