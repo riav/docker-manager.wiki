@@ -11,4 +11,4 @@ So if the docker host drops or the service migrates for some reason, dockers man
 # How it does this:
 Docker-manager will run the dockers with the implicit option (- rm) and some control labels. He keeps track of these docker, and if any one falls, it starts again.
 
-If the service migrates or for some reason the docker-manager is not running, another docker that was implicitly started in standalone mode turns off all dockers created by docker-manager and then hangs up.
+If the service migrates or for some reason the docker-manager is not running, another docker(manager-monitor) that was implicitly started in standalone mode turns off all dockers created by docker-manager and then hangs up.
