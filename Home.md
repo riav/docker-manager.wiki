@@ -9,6 +9,6 @@ Docker-manager comes to help with this. It is created as a service in swarm and 
 So if the docker host drops or the service migrates for some reason, dockers managed by docker-manager are disconnected and started on the new host that the service is instantiated.
 
 # How it does this:
-Docker-manager will run the dockers with the implicit option (- rm) and some control labels. He keeps track of these docker, and if any one falls, it starts again.
+Docker-manager will run the dockers with the implicit option (--rm) and some control labels, unless specified with the --restart option. He keeps track of these docker, and if any one falls, it starts again.
 
-If the service migrates or for some reason the docker-manager is not running, another docker(manager-monitor) that was implicitly started in standalone mode turns off all dockers created by docker-manager and then hangs up.
+If the service migrates or for some reason the docker-manager is not running, another docker(manager-gc) that was implicitly started in standalone mode turns off all dockers created by docker-manager and then hangs up.
